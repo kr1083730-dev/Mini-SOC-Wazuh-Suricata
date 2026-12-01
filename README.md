@@ -24,6 +24,5 @@ A simulated Nmap scan (`nmap -sS -A`) was launched from the Kali machine. The sy
 - `filebeat.yml`: Filebeat configuration for shipping logs securely to the Indexer.
 
 ## Author
-**Anusha Ashok Goudar**  
+**S.RAKSHITHA**  
 B.Tech Cyber Security  
-[Your University Name]
